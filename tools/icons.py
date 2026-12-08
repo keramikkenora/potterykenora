@@ -1,7 +1,7 @@
 import asyncio,sys
 from playwright.async_api import async_playwright
 OUT=sys.argv[1]
-MARK='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#F2B33D"/><path d="M13 32 C10.5 25 12.5 19 17 15.5 C18.2 14.5 18.6 12.5 17.8 10.5 H22.2 C21.4 12.5 21.8 14.5 23 15.5 C27.5 19 29.5 25 27 32 Z" fill="#A9472B"/><ellipse cx="20" cy="10.5" rx="2.6" ry=".9" fill="#7A3019"/><path d="M14.2 22 Q20 23.6 25.8 22 M13.2 26.6 Q20 28.2 26.8 26.6" stroke="#C4603C" stroke-width="1.3" fill="none"/></svg>'
+MARK='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="#F2B33D"/><g transform="translate(20 20.5) scale(1.16) translate(-19.7 -21.3)"><path d="M26.5 16.5h2.2a5 5 0 0 1 0 10h-2.2" fill="none" stroke="#A9472B" stroke-width="3.2" stroke-linecap="round"/><path d="M10.5 12.5h17v13.5a5 5 0 0 1-5 5h-7a5 5 0 0 1-5-5z" fill="#A9472B"/><path d="M10.5 12.5h17v4.2c-1.1 0-1.3 1.3-1.3 2.5s-.7 1.9-1.4 1.9-1.4-.8-1.4-2.2-.6-2-1.6-2-1.4 1-1.4 3.2-.7 2.6-1.5 2.6-1.5-.9-1.5-2.9-.4-2.7-1.4-2.7-1.4.9-1.4 2.4-.7 1.6-1.4 1.6-1.3-.8-1.3-2.1-.4-2.2-1-2.2z" fill="#0B4F5C"/><rect x="10" y="11.2" width="18" height="2.6" rx="1.3" fill="#0B4F5C"/></g></svg>'
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(executable_path='/usr/bin/google-chrome')
